@@ -1,0 +1,102 @@
+/* 标注层样式 */
+.annotation-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 999999;
+}
+
+/* 标注工具条样式 */
+.annotation-toolbar {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000000;
+  display: none;
+}
+
+.annotation-toolbar.active {
+  display: flex;
+  flex-direction: column;
+}
+
+.annotation-toolbar button {
+  margin: 2px;
+  padding: 5px 10px;
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.annotation-toolbar button:hover {
+  background-color: #e0e0e0;
+}
+
+.annotation-toolbar button.active {
+  background-color: #4285f4;
+  color: white;
+}
+
+/* 色彩选择器样式 */
+.color-palette {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 5px;
+}
+
+.color-option {
+  width: 20px;
+  height: 20px;
+  margin: 2px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.color-option.selected {
+  border-color: black;
+}
+
+/* 标注画布样式 */
+#annotation-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: auto;
+  z-index: 999999;
+  cursor: crosshair;
+}
+
+/* 提示消息样式 */
+.annotation-message {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  z-index: 1000001;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  animation: fadeInOut 3s ease-in-out;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}

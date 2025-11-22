@@ -1,0 +1,285 @@
+<div class="test-section">
+            <h2>✏️ 文字工具测试区域</h2>
+            <div class="test-area">
+                <h3>在这里测试文字工具</h3>
+                <p><strong>功能说明：</strong></p>
+                <ul>
+                    <li>📝 <strong>添加文字</strong>：点击空白位置添加新文字标注</li>
+                    <li>🔄 <strong>移动文字</strong>：拖拽文字区域可以移动位置</li>
+                    <li>🔍 <strong>缩放文字</strong>：拖拽右下角的小方块可以放大缩小文字</li>
+                    <li>🎯 <strong>智能识别</strong>：光标会根据位置自动变化（文本/移动/缩放）</li>
+                </ul>
+                <div class="text-samples">
+                    <div class="text-sample">
+                        <h4>标题区域</h4>
+                        <p>在这里添加标题文字，测试大字体效果</p>
+                    </div>
+                    <div class="text-sample">
+                        <h4>说明区域</h4>
+                        <p>在这里添加说明文字，测试中等字体</p>
+                    </div>
+                    <div class="text-sample">
+                        <h4>注释区域</h4>
+                        <p>在这里添加注释文字，测试小字体效果</p>
+                    </div>
+                    <div class="text-sample">
+                        <h4>备注区域</h4>
+                        <p>在这里添加备注文字，测试移动功能</p>
+                    </div>
+                </div>
+            </div>
+        </div><!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>插件功能测试</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .test-section {
+            background: rgba(255, 255, 255, 0.1);
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .test-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .instructions {
+            background: rgba(33, 150, 243, 0.2);
+            padding: 20px;
+            border-left: 4px solid #2196F3;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .warning {
+            background: rgba(255, 193, 7, 0.2);
+            padding: 20px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .success {
+            background: rgba(76, 175, 80, 0.2);
+            padding: 20px;
+            border-left: 4px solid #4caf50;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .test-area {
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 20px 0;
+            min-height: 200px;
+            position: relative;
+        }
+        .shape-demo {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .shape {
+            width: 100px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            border-radius: 10px;
+        }
+        .shape.red { background: #f44336; }
+        .shape.green { background: #4caf50; }
+        .shape.blue { background: #2196f3; }
+        .shape.yellow { background: #ffeb3b; color: #333; }
+        .shape.purple { background: #9c27b0; }
+        hape.orange { background: #ff9800; }
+        
+        .text-samples {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .text-sample {
+            padding: 15px;
+            border: 2px dashed #ccc;
+            border-radius: 5px;
+            text-align: center;
+        }
+        
+        h1, h2, h3 {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .feature-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #4caf50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 屏幕标注助手 - 功能测试页面</h1>
+        
+        <div class="instructions">
+            <h3>📋 测试步骤</h3>
+            <ol>
+                <li><strong>安装插件</strong>：确保插件已正确安装并启用</li>
+                <li><strong>启动标注</strong>：点击浏览器工具栏中的插件图标，选择工具和颜色，点击"开始标注"</li>
+                <li><strong>测试工具</strong>：在下方测试区域尝试不同的标注工具</li>
+                <li><strong>切换工具</strong>：在标注模式下，可以随时点击插件图标切换工具和颜色</li>
+                
+            </ol>
+        </div>
+
+        <div class="feature-list">
+            <div class="feature-item">
+                <h4>🖊️ 画笔工具</h4>
+                <p>自由绘制线条和图形</p>
+            </div>
+            <div class="feature-item">
+                <h4>📐 矩形工具</h4>
+                <p>绘制矩形框进行标注</p>
+            </div>
+            <div class="feature-item">
+                <h4>➡️ 箭头工具</h4>
+                <p>绘制指向性箭头</p>
+            </div>
+            <div class="feature-item">
+                <h4>📝 文字工具</h4>
+                <p>添加文字说明，支持拖拽移动和缩放大小</p>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>🎯 画笔工具测试区域</h2>
+            <div class="test-area">
+                <h3>在这里测试画笔工具</h3>
+                <p>尝试绘制各种线条、图形和涂鸦。测试不同颜色的效果。</p>
+                <div style="height: 100px; border: 2px dashed #ccc; margin: 20px 0; display: flex; align-items: center; justify-content: center; background: #f9f9f9;">
+                    <span style="color: #666;">画笔绘制区域</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>📦 矩形工具测试区域</h2>
+            <div class="test-area">
+                <h3>在这里测试矩形工具</h3>
+                <p>尝试绘制不同大小的矩形框，测试框选功能。</p>
+                <div class="shape-demo">
+                    <div class="shape red">红色区域</div>
+                    <div class="shape green">绿色区域</div>
+                    <div class="shape blue">蓝色区域</div>
+                    <div class="shape yellow">黄色区域</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>🏹 箭头工具测试区域</h2>
+            <div class="test-area">
+                <h3>在这里测试箭头工具</h3>
+                <p>尝试绘制指向不同方向的箭头，测试指示功能。</p>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 20px 0;">
+                    <div style="padding: 20px; background: #e3f2fd; border-radius: 8px; text-align: center;">
+                        <h4>重要信息 A</h4>
+                        <p>请用箭头指向这里</p>
+                    </div>
+                    <div style="padding: 20px; background: #f3e5f5; border-radius: 8px; text-align: center;">
+                        <h4>重要信息 B</h4>
+                        <p>请用箭头指向这里</p>
+                    </div>
+                    <div style="padding: 20px; background: #e8f5e8; border-radius: 8px; text-align: center;">
+                        <h4>重要信息 C</h4>
+                        <p>请用箭头指向这里</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>✏️ 文字工具测试区域</h2>
+            <div class="test-area">
+                <h3>在这里测试文字工具</h3>
+                <p>点击任意位置添加文字标注，添加后可以拖拽移动文字位置。</p>
+                <div class="text-samples">
+                    <div class="text-sample">
+                        <h4>标题区域</h4>
+                        <p>在这里添加标题文字</p>
+                    </div>
+                    <div class="text-sample">
+                        <h4>说明区域</h4>
+                        <p>在这里添加说明文字</p>
+                    </div>
+                    <div class="text-sample">
+                        <h4>注释区域</h4>
+                        <p>在这里添加注释文字</p>
+                    </div>
+                    <div class="text-sample">
+                        <h4>备注区域</h4>
+                        <p>在这里添加备注文字</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+
+        <div class="warning">
+            <h3>⚠️ 故障排除</h3>
+            <p>如果遇到问题，请检查：</p>
+            <ul>
+                <li>浏览器控制台是否有错误信息</li>
+                <li>插件是否已正确安装并启用</li>
+                <li>是否在支持的页面上使用（非chrome://页面）</li>
+                <li>是否已授予必要的权限</li>
+            </ul>
+        </div>
+
+        <div class="test-section">
+            <h2>🔧 快捷键测试</h2>
+            <div class="instructions">
+                <p><strong>Ctrl + Shift + A</strong> (Windows/Linux) 或 <strong>Cmd + Shift + A</strong> (Mac)：切换标注模式</p>
+                <p><strong>ESC</strong>：退出标注模式</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

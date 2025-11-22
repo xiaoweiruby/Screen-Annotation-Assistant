@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "屏幕标注助手",
+  "version": "1.0",
+  "description": "强大的Chrome屏幕标注工具，可在任何网页上绘图、标注、添加文字和形状。",
+  "permissions": ["activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "屏幕标注助手",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "toggle-annotation": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+A",
+        "mac": "Command+Shift+A"
+      },
+      "description": "切换标注模式"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*.png", "*.png", "*.jpg", "*.gif", "*.svg"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

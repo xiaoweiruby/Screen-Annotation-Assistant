@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>屏幕标注助手</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 10px;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .btn {
+      padding: 8px 12px;
+      background-color: #4285f4;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background-color: #3367d6;
+    }
+    .color-picker {
+      display: flex;
+      gap: 5px;
+      margin-top: 10px;
+    }
+    .color-option {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+    .color-option.selected {
+      border-color: black;
+    }
+    .tool-section {
+      border: 1px solid #e0e0e0;
+      padding: 10px;
+      border-radius: 4px;
+    }
+    .tool-options {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .tool-btn {
+      padding: 5px 10px;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .tool-btn.selected {
+      background-color: #e0e0e0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>屏幕标注助手</h2>
+    
+    <div class="tool-section">
+      <h3>工具</h3>
+      <div class="tool-options">
+        <div class="tool-btn selected" id="pen-tool">画笔</div>
+        <div class="tool-btn" id="rectangle-tool">矩形</div>
+        <div class="tool-btn" id="arrow-tool">箭头</div>
+        <div class="tool-btn" id="text-tool">文字</div>
+      </div>
+    </div>
+    
+    <div class="tool-section">
+      <h3>颜色</h3>
+      <div class="color-picker">
+        <div class="color-option selected" style="background-color: #FF0000;" data-color="#FF0000"></div>
+        <div class="color-option" style="background-color: #00FF00;" data-color="#00FF00"></div>
+        <div class="color-option" style="background-color: #0000FF;" data-color="#0000FF"></div>
+        <div class="color-option" style="background-color: #FFFF00;" data-color="#FFFF00"></div>
+        <div class="color-option" style="background-color: #FF00FF;" data-color="#FF00FF"></div>
+        <div class="color-option" style="background-color: #000000;" data-color="#000000"></div>
+      </div>
+    </div>
+    
+    <button id="start-annotation" class="btn">开始标注</button>
+    <button id="clear-annotations" class="btn">清除所有标注</button>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
