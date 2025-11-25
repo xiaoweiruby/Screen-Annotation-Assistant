@@ -1,6 +1,6 @@
-# Screen Annotation Assistant - 屏幕标注助手
+# 🖊️ Screen Annotation Assistant - 屏幕标注助手
 
-一款功能强大的 Chrome 浏览器扩展插件，可以在任何网页上进行标注、绘图、添加文字和形状。
+一款功能强大的 Chrome 浏览器扩展插件，可以在任何网页上进行标注、绘图、添加文字和形状。让网页标注变得简单高效！
 
 ## 功能特性
 
@@ -179,11 +179,11 @@ A: 在 `chrome://extensions/` 页面找到插件，点击"移除"按钮。
 
 MIT License
 
-## 联系方式
+## 哔哩哔哩视频地址：
+[点击这里查看视频](https://www.bilibili.com/video/BV1P7U4BiED2/?spm_id_from=333.1387.homepage.video_card.click)
 
-如有问题或建议，欢迎通过以下方式联系：
-- GitHub Issues
-- Email: your-email@example.com
+
+
 
 ---
 
